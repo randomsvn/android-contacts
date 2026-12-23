@@ -24,7 +24,7 @@ fun CountryCodeBottomSheet(
     onCodesSelected: (Set<CountryCode>) -> Unit,
     onDismiss: () -> Unit
 ) {
-    CommonBottomSheet<CountryCode>(
+    CommonBottomSheet(
         title = stringResource(R.string.filter_by_country_code),
         items = CountryCode.COMMON_CODES,
         selectedItems = selectedCodes,
