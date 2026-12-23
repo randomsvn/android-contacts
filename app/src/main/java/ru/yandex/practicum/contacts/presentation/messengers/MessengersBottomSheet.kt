@@ -22,7 +22,7 @@ fun MessengersBottomSheet(
     onAppsSelected: (Set<MessagingApp>) -> Unit,
     onDismiss: () -> Unit
 ) {
-    CommonBottomSheet<MessagingApp>(
+    CommonBottomSheet(
         title = stringResource(R.string.filter_by_messaging_app),
         items = MessagingApp.entries,
         selectedItems = selectedApps,
