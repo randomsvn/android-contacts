@@ -27,7 +27,7 @@ fun SortBottomSheet(
         items = SortOrder.entries,
         selectedItems = setOf(currentSortOrder),
         onItemsSelected = { selected ->
-            selected.firstOrNull()?.let { onSortOrderSelected(it) }
+            selected.firstOrNull { it != currentSortOrder }?.let { onSortOrderSelected(it) }
         },
         onDismiss = onDismiss
     ) { sortOrder, isSelected ->
